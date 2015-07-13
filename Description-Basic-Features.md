@@ -42,7 +42,6 @@ Defined as A/C
 
 **The number of holes**: More specifically, the number of internal contours of a blob.
 
-
 **Thinnes Ratio**:
 Inverse proportional to the circularity. Furthermore it is normed. It is defined as: 4 `*`PI`*`(A/P^2)
 
@@ -50,12 +49,10 @@ Inverse proportional to the circularity. Furthermore it is normed. It is defined
 
 **Fractal Box Dimension**: Estimated fractal dimension by the box count algorithm. The default Box-Sizes are "2,3,4,6,8,12,16,32,64". For other sizes you can use the method "getFractalBoxDimension(int`[``]` sizes)". Where sizes is an ordered array of the box sizes.
 
-
-*Region Based Moments*: Moment of a Region R of order (p+q) is defined as:
+**Region Based Moments**: Moment of a Region R of order (p+q) is defined as:
 ![](https://dl.dropbox.com/u/560426/imagej/moment.gif) where x,y are the coordinates of the pixels insede the region R.
 
 **Central Region Based Moments**:  Moment of a Region R of order (p+q) with the center of gravity (xc,yc) is defined as: https://dl.dropbox.com/u/560426/imagej/centralmoments.gif
-
 
 **Freeman Chain Code**: Outer Contour as Freeman-Chain-Code
 
