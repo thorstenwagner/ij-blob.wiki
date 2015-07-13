@@ -10,21 +10,6 @@ Furthermore you have to add the following import line to your code:
 
 Now you are able to use the IJBlob Library (see Example 1).
 
-For deploying a plugin, I also include the IJBlob.jar to the plugin JAR-File. Therefore I saved the IJBlob.jar in the folder "lib" in the plugins root directory and add the following property to the build.xml:
-
-    ...
-    <property name="lib.dir"       value="lib"/>
-    ...
-
-Furthermore I add the marked line to the target in plugins build.xml:
-    ...
-    <fileset dir="." includes="plugins.config" />
-    <fileset dir="${build}" includes="**/*.*" />
-    <fileset dir="${src}" includes="**/*.java"/>
-    <zipgroupfileset dir="${lib.dir}" includes="**/*.jar" /> <!-- THE ADDED LINE-->
-    ...
-
-Maybe this is not the best solution, but it works for me.
 ## Example 1: Extract the Blobs of an Image and Read the Perimeter of a Blob ##
 
     import ij.blob.*;
